@@ -1,6 +1,16 @@
-# Alshival API documentation
+# Welcome to Alshival
 
-Build integrations for your workspace, automate tasks, and send application logs to resources. These guides cover the public cloud API and the AlShiTasks desktop API.
+A home for your work, your team, and the assistants helping you along the way.
+
+## Start with a workspace
+
+[Meet Alshitask](Alshitask) for standalone boards, notes, and resources. [Install the desktop app](Desktop-Setup), take the [board tour](Board-Tour), or run the same UI on a VM with the [browser/server preview](Server-Mode). Optional [portal sync](Portal-Sync) connects your work to your team.
+
+[![A fictional launch board in Alshitask.](https://docs.alshival.ai/static/public-docs/images/board-light.png)](Board-Tour)
+
+## Build something with it
+
+The integration guides cover the cloud API, desktop API, MCP assistants, and resource logs. Choose your destination before configuring credentials.
 
 ## Choose a destination
 

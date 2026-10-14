@@ -1,6 +1,11 @@
 [Documentation home](Home)
 
 - [Getting started](Getting-Started)
+- [Meet Alshitask](Alshitask)
+- [Your first board](Board-Tour)
+- [Install the desktop app](Desktop-Setup)
+- [Browser / server preview](Server-Mode)
+- [Connect and sync](Portal-Sync)
 - [Authentication and permissions](Authentication)
 - [Sending resource logs](Logging)
 - [Querying logs](Querying-Logs)

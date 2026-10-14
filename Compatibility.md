@@ -11,6 +11,12 @@
 | Retention | Cloud workspace policy | Device settings and disk quotas |
 | Owner settings | Portal permissions | Private Unix socket/desktop IPC |
 
+## Browser / server preview
+
+The [server preview](Server-Mode) runs the shared workspace UI and backend on a machine you reach through a browser. It has a separate owner login and storage, and remote MCP at `/mcp` with named server-issued tokens. Resource log ingestion uses its configured base URL and scoped sender tokens. Desktop stdio configurations and cloud OAuth credentials are not interchangeable with server bearer tokens.
+
+See [Meet Alshitask](Alshitask) to choose between desktop, server, and hosted collaboration.
+
 ## Switch a logging destination
 
 Change the base URL **and** credential together. Retain workspace/resource IDs only when they identify the same synced resource at both destinations. A local-only resource must first exist at the cloud destination; copying its local UUID into a cloud URL does not create it.
