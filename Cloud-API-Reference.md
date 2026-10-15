@@ -27,7 +27,8 @@ Project Board List
 | `label_ids` | query | no | `{"anyOf": [{"type": "array", "items": {"type": "string", "format": "uuid"}}, {"type": "null"}], "title": "Label Ids"}` |
 | `archived` | query | no | `{"type": "boolean", "default": false, "title": "Archived"}` |
 | `deleted` | query | no | `{"type": "boolean", "default": false, "title": "Deleted"}` |
-| `assignee_id` | query | no | `{"anyOf": [{"type": "integer", "exclusiveMinimum": 0}, {"type": "null"}], "title": "Assignee Id"}` |
+| `assignee_id` | query | no | `{"anyOf": [{"type": "integer", "exclusiveMinimum": 0}, {"type": "string", "pattern": "^profile:[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"}, {"type": "null"}], "title": "Assignee Id"}` |
+| `reviewer_id` | query | no | `{"anyOf": [{"type": "integer", "exclusiveMinimum": 0}, {"type": "string", "pattern": "^profile:[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"}, {"type": "null"}], "title": "Reviewer Id"}` |
 | `unassigned` | query | no | `{"type": "boolean", "default": false, "title": "Unassigned"}` |
 | `priority` | query | no | `{"anyOf": [{"enum": ["low", "normal", "high", "urgent"], "type": "string"}, {"type": "null"}], "title": "Priority"}` |
 | `due_before` | query | no | `{"anyOf": [{"type": "string", "format": "date"}, {"type": "null"}], "title": "Due Before"}` |
@@ -245,7 +246,8 @@ Project Task Taxonomy
 | `label_ids` | query | no | `{"anyOf": [{"type": "array", "items": {"type": "string", "format": "uuid"}}, {"type": "null"}], "title": "Label Ids"}` |
 | `archived` | query | no | `{"type": "boolean", "default": false, "title": "Archived"}` |
 | `deleted` | query | no | `{"type": "boolean", "default": false, "title": "Deleted"}` |
-| `assignee_id` | query | no | `{"anyOf": [{"type": "integer", "exclusiveMinimum": 0}, {"type": "null"}], "title": "Assignee Id"}` |
+| `assignee_id` | query | no | `{"anyOf": [{"type": "integer", "exclusiveMinimum": 0}, {"type": "string", "pattern": "^profile:[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"}, {"type": "null"}], "title": "Assignee Id"}` |
+| `reviewer_id` | query | no | `{"anyOf": [{"type": "integer", "exclusiveMinimum": 0}, {"type": "string", "pattern": "^profile:[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"}, {"type": "null"}], "title": "Reviewer Id"}` |
 | `unassigned` | query | no | `{"type": "boolean", "default": false, "title": "Unassigned"}` |
 | `priority` | query | no | `{"anyOf": [{"enum": ["low", "normal", "high", "urgent"], "type": "string"}, {"type": "null"}], "title": "Priority"}` |
 | `due_before` | query | no | `{"anyOf": [{"type": "string", "format": "date"}, {"type": "null"}], "title": "Due Before"}` |
@@ -353,7 +355,8 @@ Project Board Statuses
 | `label_ids` | query | no | `{"anyOf": [{"type": "array", "items": {"type": "string", "format": "uuid"}}, {"type": "null"}], "title": "Label Ids"}` |
 | `archived` | query | no | `{"type": "boolean", "default": false, "title": "Archived"}` |
 | `deleted` | query | no | `{"type": "boolean", "default": false, "title": "Deleted"}` |
-| `assignee_id` | query | no | `{"anyOf": [{"type": "integer", "exclusiveMinimum": 0}, {"type": "null"}], "title": "Assignee Id"}` |
+| `assignee_id` | query | no | `{"anyOf": [{"type": "integer", "exclusiveMinimum": 0}, {"type": "string", "pattern": "^profile:[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"}, {"type": "null"}], "title": "Assignee Id"}` |
+| `reviewer_id` | query | no | `{"anyOf": [{"type": "integer", "exclusiveMinimum": 0}, {"type": "string", "pattern": "^profile:[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"}, {"type": "null"}], "title": "Reviewer Id"}` |
 | `unassigned` | query | no | `{"type": "boolean", "default": false, "title": "Unassigned"}` |
 | `priority` | query | no | `{"anyOf": [{"enum": ["low", "normal", "high", "urgent"], "type": "string"}, {"type": "null"}], "title": "Priority"}` |
 | `due_before` | query | no | `{"anyOf": [{"type": "string", "format": "date"}, {"type": "null"}], "title": "Due Before"}` |
@@ -461,7 +464,8 @@ Project Board
 | `label_ids` | query | no | `{"anyOf": [{"type": "array", "items": {"type": "string", "format": "uuid"}}, {"type": "null"}], "title": "Label Ids"}` |
 | `archived` | query | no | `{"type": "boolean", "default": false, "title": "Archived"}` |
 | `deleted` | query | no | `{"type": "boolean", "default": false, "title": "Deleted"}` |
-| `assignee_id` | query | no | `{"anyOf": [{"type": "integer", "exclusiveMinimum": 0}, {"type": "null"}], "title": "Assignee Id"}` |
+| `assignee_id` | query | no | `{"anyOf": [{"type": "integer", "exclusiveMinimum": 0}, {"type": "string", "pattern": "^profile:[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"}, {"type": "null"}], "title": "Assignee Id"}` |
+| `reviewer_id` | query | no | `{"anyOf": [{"type": "integer", "exclusiveMinimum": 0}, {"type": "string", "pattern": "^profile:[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"}, {"type": "null"}], "title": "Reviewer Id"}` |
 | `unassigned` | query | no | `{"type": "boolean", "default": false, "title": "Unassigned"}` |
 | `priority` | query | no | `{"anyOf": [{"enum": ["low", "normal", "high", "urgent"], "type": "string"}, {"type": "null"}], "title": "Priority"}` |
 | `due_before` | query | no | `{"anyOf": [{"type": "string", "format": "date"}, {"type": "null"}], "title": "Due Before"}` |
@@ -515,7 +519,8 @@ Project Timeline
 | `label_ids` | query | no | `{"anyOf": [{"type": "array", "items": {"type": "string", "format": "uuid"}}, {"type": "null"}], "title": "Label Ids"}` |
 | `archived` | query | no | `{"type": "boolean", "default": false, "title": "Archived"}` |
 | `deleted` | query | no | `{"type": "boolean", "default": false, "title": "Deleted"}` |
-| `assignee_id` | query | no | `{"anyOf": [{"type": "integer", "exclusiveMinimum": 0}, {"type": "null"}], "title": "Assignee Id"}` |
+| `assignee_id` | query | no | `{"anyOf": [{"type": "integer", "exclusiveMinimum": 0}, {"type": "string", "pattern": "^profile:[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"}, {"type": "null"}], "title": "Assignee Id"}` |
+| `reviewer_id` | query | no | `{"anyOf": [{"type": "integer", "exclusiveMinimum": 0}, {"type": "string", "pattern": "^profile:[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"}, {"type": "null"}], "title": "Reviewer Id"}` |
 | `unassigned` | query | no | `{"type": "boolean", "default": false, "title": "Unassigned"}` |
 | `priority` | query | no | `{"anyOf": [{"enum": ["low", "normal", "high", "urgent"], "type": "string"}, {"type": "null"}], "title": "Priority"}` |
 | `due_before` | query | no | `{"anyOf": [{"type": "string", "format": "date"}, {"type": "null"}], "title": "Due Before"}` |
@@ -569,7 +574,8 @@ Project Activity
 | `label_ids` | query | no | `{"anyOf": [{"type": "array", "items": {"type": "string", "format": "uuid"}}, {"type": "null"}], "title": "Label Ids"}` |
 | `archived` | query | no | `{"type": "boolean", "default": false, "title": "Archived"}` |
 | `deleted` | query | no | `{"type": "boolean", "default": false, "title": "Deleted"}` |
-| `assignee_id` | query | no | `{"anyOf": [{"type": "integer", "exclusiveMinimum": 0}, {"type": "null"}], "title": "Assignee Id"}` |
+| `assignee_id` | query | no | `{"anyOf": [{"type": "integer", "exclusiveMinimum": 0}, {"type": "string", "pattern": "^profile:[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"}, {"type": "null"}], "title": "Assignee Id"}` |
+| `reviewer_id` | query | no | `{"anyOf": [{"type": "integer", "exclusiveMinimum": 0}, {"type": "string", "pattern": "^profile:[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"}, {"type": "null"}], "title": "Reviewer Id"}` |
 | `unassigned` | query | no | `{"type": "boolean", "default": false, "title": "Unassigned"}` |
 | `priority` | query | no | `{"anyOf": [{"enum": ["low", "normal", "high", "urgent"], "type": "string"}, {"type": "null"}], "title": "Priority"}` |
 | `due_before` | query | no | `{"anyOf": [{"type": "string", "format": "date"}, {"type": "null"}], "title": "Due Before"}` |
@@ -623,7 +629,63 @@ Project Assignees
 | `label_ids` | query | no | `{"anyOf": [{"type": "array", "items": {"type": "string", "format": "uuid"}}, {"type": "null"}], "title": "Label Ids"}` |
 | `archived` | query | no | `{"type": "boolean", "default": false, "title": "Archived"}` |
 | `deleted` | query | no | `{"type": "boolean", "default": false, "title": "Deleted"}` |
-| `assignee_id` | query | no | `{"anyOf": [{"type": "integer", "exclusiveMinimum": 0}, {"type": "null"}], "title": "Assignee Id"}` |
+| `assignee_id` | query | no | `{"anyOf": [{"type": "integer", "exclusiveMinimum": 0}, {"type": "string", "pattern": "^profile:[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"}, {"type": "null"}], "title": "Assignee Id"}` |
+| `reviewer_id` | query | no | `{"anyOf": [{"type": "integer", "exclusiveMinimum": 0}, {"type": "string", "pattern": "^profile:[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"}, {"type": "null"}], "title": "Reviewer Id"}` |
+| `unassigned` | query | no | `{"type": "boolean", "default": false, "title": "Unassigned"}` |
+| `priority` | query | no | `{"anyOf": [{"enum": ["low", "normal", "high", "urgent"], "type": "string"}, {"type": "null"}], "title": "Priority"}` |
+| `due_before` | query | no | `{"anyOf": [{"type": "string", "format": "date"}, {"type": "null"}], "title": "Due Before"}` |
+| `due_after` | query | no | `{"anyOf": [{"type": "string", "format": "date"}, {"type": "null"}], "title": "Due After"}` |
+| `kind` | query | no | `{"anyOf": [{"enum": ["task", "service_ticket"], "type": "string"}, {"type": "null"}], "title": "Kind"}` |
+| `deliverable_id` | query | no | `{"anyOf": [{"type": "string", "format": "uuid"}, {"type": "null"}], "title": "Deliverable Id"}` |
+
+### Responses
+
+```json
+{
+  "200": {
+    "description": "Successful Response",
+    "content": {
+      "application/json": {
+        "schema": {}
+      }
+    }
+  },
+  "422": {
+    "description": "Validation Error",
+    "content": {
+      "application/json": {
+        "schema": {
+          "$ref": "#/components/schemas/HTTPValidationError"
+        }
+      }
+    }
+  }
+}
+```
+
+## GET /v1/workspaces/{workspace_id}/project/identity
+
+Project Identity
+
+
+
+### Parameters
+
+| Name | Location | Required | Schema |
+| --- | --- | --- | --- |
+| `workspace_id` | path | yes | `{"type": "string", "format": "uuid", "title": "Workspace Id"}` |
+| `board_id` | query | no | `{"anyOf": [{"type": "string", "format": "uuid"}, {"type": "null"}], "title": "Board Id"}` |
+| `cursor` | query | no | `{"anyOf": [{"type": "string"}, {"type": "null"}], "title": "Cursor"}` |
+| `limit` | query | no | `{"type": "integer", "maximum": 100, "minimum": 1, "default": 50, "title": "Limit"}` |
+| `q` | query | no | `{"anyOf": [{"type": "string", "maxLength": 160}, {"type": "null"}], "title": "Q"}` |
+| `state` | query | no | `{"anyOf": [{"type": "string"}, {"type": "null"}], "title": "State"}` |
+| `status_id` | query | no | `{"anyOf": [{"type": "string", "format": "uuid"}, {"type": "null"}], "title": "Status Id"}` |
+| `type_ids` | query | no | `{"anyOf": [{"type": "array", "items": {"type": "string", "format": "uuid"}}, {"type": "null"}], "title": "Type Ids"}` |
+| `label_ids` | query | no | `{"anyOf": [{"type": "array", "items": {"type": "string", "format": "uuid"}}, {"type": "null"}], "title": "Label Ids"}` |
+| `archived` | query | no | `{"type": "boolean", "default": false, "title": "Archived"}` |
+| `deleted` | query | no | `{"type": "boolean", "default": false, "title": "Deleted"}` |
+| `assignee_id` | query | no | `{"anyOf": [{"type": "integer", "exclusiveMinimum": 0}, {"type": "string", "pattern": "^profile:[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"}, {"type": "null"}], "title": "Assignee Id"}` |
+| `reviewer_id` | query | no | `{"anyOf": [{"type": "integer", "exclusiveMinimum": 0}, {"type": "string", "pattern": "^profile:[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"}, {"type": "null"}], "title": "Reviewer Id"}` |
 | `unassigned` | query | no | `{"type": "boolean", "default": false, "title": "Unassigned"}` |
 | `priority` | query | no | `{"anyOf": [{"enum": ["low", "normal", "high", "urgent"], "type": "string"}, {"type": "null"}], "title": "Priority"}` |
 | `due_before` | query | no | `{"anyOf": [{"type": "string", "format": "date"}, {"type": "null"}], "title": "Due Before"}` |
@@ -677,7 +739,8 @@ Project Deliverable List
 | `label_ids` | query | no | `{"anyOf": [{"type": "array", "items": {"type": "string", "format": "uuid"}}, {"type": "null"}], "title": "Label Ids"}` |
 | `archived` | query | no | `{"type": "boolean", "default": false, "title": "Archived"}` |
 | `deleted` | query | no | `{"type": "boolean", "default": false, "title": "Deleted"}` |
-| `assignee_id` | query | no | `{"anyOf": [{"type": "integer", "exclusiveMinimum": 0}, {"type": "null"}], "title": "Assignee Id"}` |
+| `assignee_id` | query | no | `{"anyOf": [{"type": "integer", "exclusiveMinimum": 0}, {"type": "string", "pattern": "^profile:[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"}, {"type": "null"}], "title": "Assignee Id"}` |
+| `reviewer_id` | query | no | `{"anyOf": [{"type": "integer", "exclusiveMinimum": 0}, {"type": "string", "pattern": "^profile:[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"}, {"type": "null"}], "title": "Reviewer Id"}` |
 | `unassigned` | query | no | `{"type": "boolean", "default": false, "title": "Unassigned"}` |
 | `priority` | query | no | `{"anyOf": [{"enum": ["low", "normal", "high", "urgent"], "type": "string"}, {"type": "null"}], "title": "Priority"}` |
 | `due_before` | query | no | `{"anyOf": [{"type": "string", "format": "date"}, {"type": "null"}], "title": "Due Before"}` |
@@ -789,7 +852,8 @@ Project Deliverable Get
 | `label_ids` | query | no | `{"anyOf": [{"type": "array", "items": {"type": "string", "format": "uuid"}}, {"type": "null"}], "title": "Label Ids"}` |
 | `archived` | query | no | `{"type": "boolean", "default": false, "title": "Archived"}` |
 | `deleted` | query | no | `{"type": "boolean", "default": false, "title": "Deleted"}` |
-| `assignee_id` | query | no | `{"anyOf": [{"type": "integer", "exclusiveMinimum": 0}, {"type": "null"}], "title": "Assignee Id"}` |
+| `assignee_id` | query | no | `{"anyOf": [{"type": "integer", "exclusiveMinimum": 0}, {"type": "string", "pattern": "^profile:[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"}, {"type": "null"}], "title": "Assignee Id"}` |
+| `reviewer_id` | query | no | `{"anyOf": [{"type": "integer", "exclusiveMinimum": 0}, {"type": "string", "pattern": "^profile:[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"}, {"type": "null"}], "title": "Reviewer Id"}` |
 | `unassigned` | query | no | `{"type": "boolean", "default": false, "title": "Unassigned"}` |
 | `priority` | query | no | `{"anyOf": [{"enum": ["low", "normal", "high", "urgent"], "type": "string"}, {"type": "null"}], "title": "Priority"}` |
 | `due_before` | query | no | `{"anyOf": [{"type": "string", "format": "date"}, {"type": "null"}], "title": "Due Before"}` |
@@ -953,7 +1017,8 @@ Project Task List
 | `label_ids` | query | no | `{"anyOf": [{"type": "array", "items": {"type": "string", "format": "uuid"}}, {"type": "null"}], "title": "Label Ids"}` |
 | `archived` | query | no | `{"type": "boolean", "default": false, "title": "Archived"}` |
 | `deleted` | query | no | `{"type": "boolean", "default": false, "title": "Deleted"}` |
-| `assignee_id` | query | no | `{"anyOf": [{"type": "integer", "exclusiveMinimum": 0}, {"type": "null"}], "title": "Assignee Id"}` |
+| `assignee_id` | query | no | `{"anyOf": [{"type": "integer", "exclusiveMinimum": 0}, {"type": "string", "pattern": "^profile:[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"}, {"type": "null"}], "title": "Assignee Id"}` |
+| `reviewer_id` | query | no | `{"anyOf": [{"type": "integer", "exclusiveMinimum": 0}, {"type": "string", "pattern": "^profile:[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"}, {"type": "null"}], "title": "Reviewer Id"}` |
 | `unassigned` | query | no | `{"type": "boolean", "default": false, "title": "Unassigned"}` |
 | `priority` | query | no | `{"anyOf": [{"enum": ["low", "normal", "high", "urgent"], "type": "string"}, {"type": "null"}], "title": "Priority"}` |
 | `due_before` | query | no | `{"anyOf": [{"type": "string", "format": "date"}, {"type": "null"}], "title": "Due Before"}` |
@@ -1065,7 +1130,8 @@ Project Task Get
 | `label_ids` | query | no | `{"anyOf": [{"type": "array", "items": {"type": "string", "format": "uuid"}}, {"type": "null"}], "title": "Label Ids"}` |
 | `archived` | query | no | `{"type": "boolean", "default": false, "title": "Archived"}` |
 | `deleted` | query | no | `{"type": "boolean", "default": false, "title": "Deleted"}` |
-| `assignee_id` | query | no | `{"anyOf": [{"type": "integer", "exclusiveMinimum": 0}, {"type": "null"}], "title": "Assignee Id"}` |
+| `assignee_id` | query | no | `{"anyOf": [{"type": "integer", "exclusiveMinimum": 0}, {"type": "string", "pattern": "^profile:[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"}, {"type": "null"}], "title": "Assignee Id"}` |
+| `reviewer_id` | query | no | `{"anyOf": [{"type": "integer", "exclusiveMinimum": 0}, {"type": "string", "pattern": "^profile:[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"}, {"type": "null"}], "title": "Reviewer Id"}` |
 | `unassigned` | query | no | `{"type": "boolean", "default": false, "title": "Unassigned"}` |
 | `priority` | query | no | `{"anyOf": [{"enum": ["low", "normal", "high", "urgent"], "type": "string"}, {"type": "null"}], "title": "Priority"}` |
 | `due_before` | query | no | `{"anyOf": [{"type": "string", "format": "date"}, {"type": "null"}], "title": "Due Before"}` |
@@ -1284,7 +1350,8 @@ Project Note List
 | `label_ids` | query | no | `{"anyOf": [{"type": "array", "items": {"type": "string", "format": "uuid"}}, {"type": "null"}], "title": "Label Ids"}` |
 | `archived` | query | no | `{"type": "boolean", "default": false, "title": "Archived"}` |
 | `deleted` | query | no | `{"type": "boolean", "default": false, "title": "Deleted"}` |
-| `assignee_id` | query | no | `{"anyOf": [{"type": "integer", "exclusiveMinimum": 0}, {"type": "null"}], "title": "Assignee Id"}` |
+| `assignee_id` | query | no | `{"anyOf": [{"type": "integer", "exclusiveMinimum": 0}, {"type": "string", "pattern": "^profile:[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"}, {"type": "null"}], "title": "Assignee Id"}` |
+| `reviewer_id` | query | no | `{"anyOf": [{"type": "integer", "exclusiveMinimum": 0}, {"type": "string", "pattern": "^profile:[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"}, {"type": "null"}], "title": "Reviewer Id"}` |
 | `unassigned` | query | no | `{"type": "boolean", "default": false, "title": "Unassigned"}` |
 | `priority` | query | no | `{"anyOf": [{"enum": ["low", "normal", "high", "urgent"], "type": "string"}, {"type": "null"}], "title": "Priority"}` |
 | `due_before` | query | no | `{"anyOf": [{"type": "string", "format": "date"}, {"type": "null"}], "title": "Due Before"}` |
@@ -1396,7 +1463,8 @@ Project Note Get
 | `label_ids` | query | no | `{"anyOf": [{"type": "array", "items": {"type": "string", "format": "uuid"}}, {"type": "null"}], "title": "Label Ids"}` |
 | `archived` | query | no | `{"type": "boolean", "default": false, "title": "Archived"}` |
 | `deleted` | query | no | `{"type": "boolean", "default": false, "title": "Deleted"}` |
-| `assignee_id` | query | no | `{"anyOf": [{"type": "integer", "exclusiveMinimum": 0}, {"type": "null"}], "title": "Assignee Id"}` |
+| `assignee_id` | query | no | `{"anyOf": [{"type": "integer", "exclusiveMinimum": 0}, {"type": "string", "pattern": "^profile:[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"}, {"type": "null"}], "title": "Assignee Id"}` |
+| `reviewer_id` | query | no | `{"anyOf": [{"type": "integer", "exclusiveMinimum": 0}, {"type": "string", "pattern": "^profile:[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"}, {"type": "null"}], "title": "Reviewer Id"}` |
 | `unassigned` | query | no | `{"type": "boolean", "default": false, "title": "Unassigned"}` |
 | `priority` | query | no | `{"anyOf": [{"enum": ["low", "normal", "high", "urgent"], "type": "string"}, {"type": "null"}], "title": "Priority"}` |
 | `due_before` | query | no | `{"anyOf": [{"type": "string", "format": "date"}, {"type": "null"}], "title": "Due Before"}` |
@@ -1560,7 +1628,8 @@ Project Ticket List
 | `label_ids` | query | no | `{"anyOf": [{"type": "array", "items": {"type": "string", "format": "uuid"}}, {"type": "null"}], "title": "Label Ids"}` |
 | `archived` | query | no | `{"type": "boolean", "default": false, "title": "Archived"}` |
 | `deleted` | query | no | `{"type": "boolean", "default": false, "title": "Deleted"}` |
-| `assignee_id` | query | no | `{"anyOf": [{"type": "integer", "exclusiveMinimum": 0}, {"type": "null"}], "title": "Assignee Id"}` |
+| `assignee_id` | query | no | `{"anyOf": [{"type": "integer", "exclusiveMinimum": 0}, {"type": "string", "pattern": "^profile:[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"}, {"type": "null"}], "title": "Assignee Id"}` |
+| `reviewer_id` | query | no | `{"anyOf": [{"type": "integer", "exclusiveMinimum": 0}, {"type": "string", "pattern": "^profile:[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"}, {"type": "null"}], "title": "Reviewer Id"}` |
 | `unassigned` | query | no | `{"type": "boolean", "default": false, "title": "Unassigned"}` |
 | `priority` | query | no | `{"anyOf": [{"enum": ["low", "normal", "high", "urgent"], "type": "string"}, {"type": "null"}], "title": "Priority"}` |
 | `due_before` | query | no | `{"anyOf": [{"type": "string", "format": "date"}, {"type": "null"}], "title": "Due Before"}` |
@@ -1672,7 +1741,8 @@ Project Ticket Get
 | `label_ids` | query | no | `{"anyOf": [{"type": "array", "items": {"type": "string", "format": "uuid"}}, {"type": "null"}], "title": "Label Ids"}` |
 | `archived` | query | no | `{"type": "boolean", "default": false, "title": "Archived"}` |
 | `deleted` | query | no | `{"type": "boolean", "default": false, "title": "Deleted"}` |
-| `assignee_id` | query | no | `{"anyOf": [{"type": "integer", "exclusiveMinimum": 0}, {"type": "null"}], "title": "Assignee Id"}` |
+| `assignee_id` | query | no | `{"anyOf": [{"type": "integer", "exclusiveMinimum": 0}, {"type": "string", "pattern": "^profile:[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"}, {"type": "null"}], "title": "Assignee Id"}` |
+| `reviewer_id` | query | no | `{"anyOf": [{"type": "integer", "exclusiveMinimum": 0}, {"type": "string", "pattern": "^profile:[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"}, {"type": "null"}], "title": "Reviewer Id"}` |
 | `unassigned` | query | no | `{"type": "boolean", "default": false, "title": "Unassigned"}` |
 | `priority` | query | no | `{"anyOf": [{"enum": ["low", "normal", "high", "urgent"], "type": "string"}, {"type": "null"}], "title": "Priority"}` |
 | `due_before` | query | no | `{"anyOf": [{"type": "string", "format": "date"}, {"type": "null"}], "title": "Due Before"}` |
@@ -1782,7 +1852,8 @@ Project Note Replies
 | `label_ids` | query | no | `{"anyOf": [{"type": "array", "items": {"type": "string", "format": "uuid"}}, {"type": "null"}], "title": "Label Ids"}` |
 | `archived` | query | no | `{"type": "boolean", "default": false, "title": "Archived"}` |
 | `deleted` | query | no | `{"type": "boolean", "default": false, "title": "Deleted"}` |
-| `assignee_id` | query | no | `{"anyOf": [{"type": "integer", "exclusiveMinimum": 0}, {"type": "null"}], "title": "Assignee Id"}` |
+| `assignee_id` | query | no | `{"anyOf": [{"type": "integer", "exclusiveMinimum": 0}, {"type": "string", "pattern": "^profile:[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"}, {"type": "null"}], "title": "Assignee Id"}` |
+| `reviewer_id` | query | no | `{"anyOf": [{"type": "integer", "exclusiveMinimum": 0}, {"type": "string", "pattern": "^profile:[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"}, {"type": "null"}], "title": "Reviewer Id"}` |
 | `unassigned` | query | no | `{"type": "boolean", "default": false, "title": "Unassigned"}` |
 | `priority` | query | no | `{"anyOf": [{"enum": ["low", "normal", "high", "urgent"], "type": "string"}, {"type": "null"}], "title": "Priority"}` |
 | `due_before` | query | no | `{"anyOf": [{"type": "string", "format": "date"}, {"type": "null"}], "title": "Due Before"}` |
@@ -1895,7 +1966,8 @@ Project Ticket Messages
 | `label_ids` | query | no | `{"anyOf": [{"type": "array", "items": {"type": "string", "format": "uuid"}}, {"type": "null"}], "title": "Label Ids"}` |
 | `archived` | query | no | `{"type": "boolean", "default": false, "title": "Archived"}` |
 | `deleted` | query | no | `{"type": "boolean", "default": false, "title": "Deleted"}` |
-| `assignee_id` | query | no | `{"anyOf": [{"type": "integer", "exclusiveMinimum": 0}, {"type": "null"}], "title": "Assignee Id"}` |
+| `assignee_id` | query | no | `{"anyOf": [{"type": "integer", "exclusiveMinimum": 0}, {"type": "string", "pattern": "^profile:[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"}, {"type": "null"}], "title": "Assignee Id"}` |
+| `reviewer_id` | query | no | `{"anyOf": [{"type": "integer", "exclusiveMinimum": 0}, {"type": "string", "pattern": "^profile:[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"}, {"type": "null"}], "title": "Reviewer Id"}` |
 | `unassigned` | query | no | `{"type": "boolean", "default": false, "title": "Unassigned"}` |
 | `priority` | query | no | `{"anyOf": [{"enum": ["low", "normal", "high", "urgent"], "type": "string"}, {"type": "null"}], "title": "Priority"}` |
 | `due_before` | query | no | `{"anyOf": [{"type": "string", "format": "date"}, {"type": "null"}], "title": "Due Before"}` |
@@ -2063,7 +2135,8 @@ Project Task Comments
 | `label_ids` | query | no | `{"anyOf": [{"type": "array", "items": {"type": "string", "format": "uuid"}}, {"type": "null"}], "title": "Label Ids"}` |
 | `archived` | query | no | `{"type": "boolean", "default": false, "title": "Archived"}` |
 | `deleted` | query | no | `{"type": "boolean", "default": false, "title": "Deleted"}` |
-| `assignee_id` | query | no | `{"anyOf": [{"type": "integer", "exclusiveMinimum": 0}, {"type": "null"}], "title": "Assignee Id"}` |
+| `assignee_id` | query | no | `{"anyOf": [{"type": "integer", "exclusiveMinimum": 0}, {"type": "string", "pattern": "^profile:[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"}, {"type": "null"}], "title": "Assignee Id"}` |
+| `reviewer_id` | query | no | `{"anyOf": [{"type": "integer", "exclusiveMinimum": 0}, {"type": "string", "pattern": "^profile:[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"}, {"type": "null"}], "title": "Reviewer Id"}` |
 | `unassigned` | query | no | `{"type": "boolean", "default": false, "title": "Unassigned"}` |
 | `priority` | query | no | `{"anyOf": [{"enum": ["low", "normal", "high", "urgent"], "type": "string"}, {"type": "null"}], "title": "Priority"}` |
 | `due_before` | query | no | `{"anyOf": [{"type": "string", "format": "date"}, {"type": "null"}], "title": "Due Before"}` |
@@ -3881,6 +3954,10 @@ Request/response `$ref` values refer to these component schemas.
             {
               "type": "integer",
               "exclusiveMinimum": 0.0
+            },
+            {
+              "type": "string",
+              "pattern": "^profile:[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"
             },
             {
               "type": "null"
@@ -5794,6 +5871,10 @@ Request/response `$ref` values refer to these component schemas.
               "exclusiveMinimum": 0.0
             },
             {
+              "type": "string",
+              "pattern": "^profile:[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"
+            },
+            {
               "type": "null"
             }
           ],
@@ -5804,6 +5885,10 @@ Request/response `$ref` values refer to these component schemas.
             {
               "type": "integer",
               "exclusiveMinimum": 0.0
+            },
+            {
+              "type": "string",
+              "pattern": "^profile:[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"
             },
             {
               "type": "null"
@@ -6039,6 +6124,10 @@ Request/response `$ref` values refer to these component schemas.
               "exclusiveMinimum": 0.0
             },
             {
+              "type": "string",
+              "pattern": "^profile:[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"
+            },
+            {
               "type": "null"
             }
           ],
@@ -6049,6 +6138,10 @@ Request/response `$ref` values refer to these component schemas.
             {
               "type": "integer",
               "exclusiveMinimum": 0.0
+            },
+            {
+              "type": "string",
+              "pattern": "^profile:[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"
             },
             {
               "type": "null"

@@ -219,5 +219,9 @@ that the portal has committed a change. Queued changes, permission failures and
 conflicts remain visible in workspace sync status. Local-only workspaces and
 local log/monitoring tools remain desktop extensions, not portal resources.
 
+## Local assignment webhooks
+
+See [webhook setup and event contract](Webhooks) for owner-only subscription management, signed private-network deliveries and receiver integration. `GET /v1/projects/items/{id}/assignment?workspace_id={workspace}` requires project-read access and returns the local task’s current assignment and assignment revision for freshness checks. It does not change the shared MCP tool schemas.
+
 ---
 Published from the versioned [Alshival documentation source](https://docs.alshival.ai/). Edit the source rather than this generated page.

@@ -22,5 +22,9 @@ The [Alshival Local companion](https://github.com/Alshival-Ai/alshitasks/tree/ma
 
 Once connected, try: "List my workspaces, then summarize the tasks in progress on my launch board." Select the intended workspace before asking for edits. For a visual walkthrough, see [Your first board](Board-Tour).
 
+## Start work from an assignment
+
+Use [local assignment webhooks](Webhooks) to notify your existing harness when a local task is assigned, reassigned, unassigned or deleted. The receiving service owns execution and cancellation; agents use MCP for task progress and results. The event format works with any agent tool.
+
 ---
 Published from the versioned [Alshival documentation source](https://docs.alshival.ai/). Edit the source rather than this generated page.

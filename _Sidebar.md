@@ -16,6 +16,7 @@
 - [Services, entitlements and usage](Services)
 - [Cloud and desktop compatibility](Compatibility)
 - [Agents and MCP](Agents)
+- [Local assignment webhooks](Webhooks)
 - [Troubleshooting](Troubleshooting)
 - [Desktop API](Desktop-Api)
 - [Cloud API reference](Cloud-API-Reference)
